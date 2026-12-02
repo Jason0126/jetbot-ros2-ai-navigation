@@ -8,8 +8,6 @@
 
 目前已完成 ROS 2 Package 化，使用 Ament Python、Colcon 與自製 Launch File 統一管理 WSL2 端的功能模組。完整系統的主要啟動流程由六個終端機簡化為兩個（Windows Isaac Sim 與 WSL2 Bringup）。
 
-> 目前已在既有開發環境完成四個 Package 的基本啟動驗證及 HMI 網頁功能確認；完整依賴宣告與跨電腦重新部署仍待驗證。
-
 ## 1. 專案功能
 
 ### 1.1 機器人模擬與控制
